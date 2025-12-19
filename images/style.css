@@ -76,11 +76,11 @@ nav ul li a:hover::after{
 }
 
 .header-text h1{
-  color:  rgb(255, 145, 0);
+  color: #fff
 }
 
 .header-text p{
-  color: rgba(255, 0, 0, 0.925);
+  color:  rgb(255, 145, 0);
 }
 .header-text h1 span{
   color: rgb(255, 105, 0);
@@ -289,7 +289,7 @@ font-size: 25px;
 }
 .social-icons a:hover{
   color: #ff004f;
-  transform; translateY(-5px);
+  transform: translateY(-5px);
 }
 .btn.btn2{
   display: inline-block;
@@ -324,19 +324,22 @@ form .btn2{
   margin-top: 20px;
 }
 /*-----------css for small screen----------*/
-nav.fas{
+nav.fa{
   display: none;
 }
-@media only services and (max-width: 600px){
+@media only screen and (max-width: 600px){
   #header{
-  background-image: url(images/phone-background.png);
+  background-image: url(1000097537.jpg);
   
 }
 .header-text{
   margin-top: 100%;
-  font-size: 30pc;
+  font-size: 16px;
 }
-nav.fas{
+.header-text h1{
+  font-size: 30px;
+}
+nav.fa{
   display: block;
   font-size: 25px;
 }
@@ -344,20 +347,21 @@ nav ul{
   background: #ff004f;
   position: fixed;
   top: 0;
-  right: -200px;;
+  right: -200px;
   width: 200px;
   height: 100vh;
   padding-top: 50px;
   z-index: 2;
   transition: right 0.5s;
+
 }
 nav ul li{
   display: block;
   margin: 25px;
 }
-nav ul .fas{
+nav ul .fa{
   position: absolute;
-  top:25px;
+  top: 25px;
   left: 25px;
   cursor: pointer;
 }
@@ -374,7 +378,7 @@ nav ul .fas{
   font-size: 14px;
 }
 .tab-links{
-  fot-size: 16px;
+  font-size: 16px;
   margin-right: 20px;
 }
 .contact-left, .contact-right{
